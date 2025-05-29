@@ -1,0 +1,7 @@
+version: '3.8'
+services:
+  restassured-tests:
+    build: .
+    volumes:
+      - .:/app
+      - ~/.m2:/root/.m2
